@@ -1,0 +1,132 @@
+{
+ "format": "madani-corpus-export",
+ "version": 1,
+ "generated": "2026-12-05",
+ "title": "مساعد مدني — تصدير قاعدة المواد القانونية",
+ "language": "ar",
+ "encoding": "UTF-8",
+ "counts": {
+  "articles": 23982,
+  "laws": 385,
+  "articles_with_src": 15151,
+  "articles_without_src": 8831,
+  "by_legal_status": {
+   "unchecked": 17196,
+   "in_force_until_date": 124,
+   "in_force": 5574,
+   "enacted_not_in_force": 552,
+   "repealed": 536
+  },
+  "by_confidence": {
+   "two_source": 5325,
+   "single_source": 18657
+  },
+  "parts": 9,
+  "total_bytes": 29844182
+ },
+ "layout": "كل ملف جزء يحتوي كائنًا واحدًا: {format,version,part,of,count,articles:[...]}. المادة كائن مسطّح بمفاتيح كما في القاعدة الأصلية.",
+ "fields": {
+  "id": "رقم تسلسلي فريد داخل الملف (1..23982)",
+  "aid": "نفس المعرّف كنص",
+  "n": "رقم المادة كما هو مطبوع في القانون (نص، قد يكون أرقامًا عربية)",
+  "k": "نوع المادة النصية (plain)",
+  "law": "اسم القانون بالعربية",
+  "lawKey": "مفتاح قصير للقانون",
+  "ln": "رقم القانون كنص (مثال \"131\")",
+  "ly": "سنة القانون (مثال \"1948\")",
+  "text": "نص المادة كاملًا، UTF-8، عربي",
+  "status": "الحالة كما وردت في المصدر (ساري/ملغي…)",
+  "lc": "حالة التحقق من النفاذ: unchecked | in_force | repealed | enacted_not_in_force | in_force_until_date",
+  "c": "درجة الثقة في النص: single_source | two_source",
+  "b": "أساس الإدراج: carried_from_base | secondary_source | …",
+  "src": "رابط المصدر الذي طابق نص المادة (غائب في 8,831 مادة)",
+  "tier": "درجة الترتيب (افتراضي 2)",
+  "heading": "عنوان الباب/الفصل داخل القانون",
+  "notes": "ملاحظات المنشأ والتحقق (نص حر)",
+  "ed": "تاريخ التحرير أو آخر تعديل (YYYY-MM-DD)",
+  "sp": "قوانين سابقة استُبدلت بهذا القانون (مفصولة بفواصل)",
+  "sb": "القانون الذي حلّ محل هذه المادة",
+  "en": "القانون الذي ألغى هذه المادة",
+  "lg": "كائن حالة القانون على مستوى القانون كله",
+  "va": "حقل تحقق داخلي — غير مستخدم في العرض",
+  "vl": "حقل تحقق داخلي — غير مستخدم في العرض",
+  "tn": "مرجع نصي داخلي"
+ },
+ "parts": [
+  {
+   "name": "21-part-01.json",
+   "bytes": 3498004,
+   "sha256": "f788e07432593ff5b8580bb44b5992cbfe6160082311eea97d0202f0de3f1a6a",
+   "count": 3308
+  },
+  {
+   "name": "22-part-02.json",
+   "bytes": 3511531,
+   "sha256": "8b378b99cf7a60dd22caf7767163d2f13e731ef9b4ac1ad554f638c3a8780380",
+   "count": 2860
+  },
+  {
+   "name": "23-part-03.json",
+   "bytes": 3508418,
+   "sha256": "b9c534f47f1f977b5bdc278e6d048e9653125e097aab159d249f983b2b0b127c",
+   "count": 2951
+  },
+  {
+   "name": "24-part-04.json",
+   "bytes": 3508422,
+   "sha256": "9d58638b25cf3a9a882190615fb598b237d2ba731b049c3cb21f77f756aa8032",
+   "count": 2597
+  },
+  {
+   "name": "25-part-05.json",
+   "bytes": 3514490,
+   "sha256": "01d5db21ea41255f29936e5edfbe6b09ef0c1a8d72acbdada7473b9f8d3f8f6c",
+   "count": 2493
+  },
+  {
+   "name": "26-part-06.json",
+   "bytes": 3506780,
+   "sha256": "bdbb909ab1384af69bcabd356f4cfb311d28272eeb81b46c91c35837cb44b160",
+   "count": 2718
+  },
+  {
+   "name": "27-part-07.json",
+   "bytes": 3509093,
+   "sha256": "117c1bbfb38d185952902e578cbf374de14c831a6489af79654a82226d899458",
+   "count": 2715
+  },
+  {
+   "name": "28-part-08.json",
+   "bytes": 3502552,
+   "sha256": "992b315a80bd6695770e5fcea55be8fc24370697bf50012cf661029d5bfee7d7",
+   "count": 2884
+  },
+  {
+   "name": "29-part-09.json",
+   "bytes": 1784892,
+   "sha256": "d833a33f0ab7bfcc5aa16cd280dd781e6e67a915f8b21c7e49f53e5a18c45c6a",
+   "count": 1456
+  }
+ ],
+ "whole": {
+  "sha256": "693d7ba3ca09e6758e344d73fcf1245b453f2f62219c3c006d4721738b44594a",
+  "bytes": 29844182,
+  "how": "sha256 على تجميع ملفات الأجزاء بالترتيب كما هي بايت ببايت، مقيسة من الملفات المخدومة على Pages"
+ },
+ "verify": "sha256sum part-*.json ثم cat part-01.json … | sha256sum",
+ "excluded": {
+  "rulings_layer": {
+   "count": 2118,
+   "cassation": 1135,
+   "constitutional": 983,
+   "note": "طبقة الأحكام القضائية منفصلة ولم تُضمَّن"
+  }
+ },
+ "licence": {
+  "declared": false,
+  "note": "لا توجد رخصة معلنة. النصوص التشريعية المصرية المنشورة نصوص عامة، لكن لا نؤكد حق إعادة التوزيع. من يدمج البيانات يراجع الحقوق قبل النشر."
+ },
+ "integrity_note": "8,831 مادة بلا حقل src و17,196 مادة حالتها unchecked؛ بيانات مُجمَّعة آليًا وليست مرجعًا نهائيًا دون مراجعة بشرية.",
+ "base_url": "https://hsjxvk846-stack.github.io/madani-config/export/",
+ "names_note": "أسماء الأجزاء فيها بادئة رقمية من أداة الرفع؛ الأسماء كما هي مخدومة ومطابقة لما في هذا الدليل."
+}
