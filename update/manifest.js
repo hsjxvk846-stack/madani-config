@@ -1,0 +1,1 @@
+window.__MADANI_UPDATE={"app": "com.mosaed.madani", "versionCode": 114, "versionName": "0.13.2", "url": "https://hsjxvk846-stack.github.io/madani-config/update/mosaed_madani_v66.apk", "sha256": "e07d753c61e9531e76bcebe4f32ce1fdaa9b2464c6106943410a1a6cd66b57c0", "size": 9359889, "notes": "0.13.2: تحديث داخل التطبيق، إصلاح الأقسام الفارغة، الأحكام في الإجابة، تصحيح رقم القانون"};
