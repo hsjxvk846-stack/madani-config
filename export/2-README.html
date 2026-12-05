@@ -1,0 +1,51 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تصدير قاعدة مساعد مدني — الدليل</title>
+<style>body{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;max-width:1000px;margin:24px auto;padding:0 16px;line-height:1.9;color:#1b2320;background:#fbfbf9}h1{font-size:23px;margin:0 0 6px}h2{font-size:17px;margin-top:26px;border-bottom:1px solid #e2e2dd;padding-bottom:4px}table{border-collapse:collapse;width:100%;font-size:12.5px;margin-top:8px}th,td{border-bottom:1px solid #e8e8e3;padding:6px;text-align:right;vertical-align:top}th{background:#f0f1ee}code{background:#eef0ec;padding:1px 4px;border-radius:3px;direction:ltr;unicode-bidi:isolate;display:inline-block;font-size:11.5px;word-break:break-all;text-align:left}a{color:#0b5f4a}.n{color:#6b7670;font-size:13px}.box{background:#f2f4f0;border:1px solid #e2e6de;border-radius:6px;padding:10px 14px;margin-top:10px;font-size:13px}@media(max-width:640px){table{font-size:11px}code{font-size:9.5px}}</style>
+<h1>تصدير قاعدة «مساعد مدني» — للدمج في نظام آخر</h1>
+<p class="n">JSON عادي UTF-8، بلا ضغط وبلا base64. 23,982 مادة في 385 قانونًا، مقسّمة إلى 9 ملفات. الحجم الكلي 29,844,182 بايت.</p>
+<div class="box"><b>الدليل للآلة:</b> <a href="README.json">README.json</a> — قائمة الحقول والأعداد وبصمة كل جزء والبصمة الكاملة.<br><b>البصمة الكاملة:</b> <code>693d7ba3ca09e6758e344d73fcf1245b453f2f62219c3c006d4721738b44594a</code> — تُحسب على تجميع ملفات الأجزاء بالترتيب كما هي بايت ببايت، ومقيسة من الملفات المخدومة فعلًا.</div>
+<h2>الأجزاء</h2><table><tr><th>#</th><th>الملف</th><th>العدد</th><th>الحجم</th><th>sha256</th></tr>
+<tr><td>1</td><td><code>21-part-01.json</code></td><td>3308</td><td>3,498,004 بايت</td><td><code>f788e07432593ff5b8580bb44b5992cbfe6160082311eea97d0202f0de3f1a6a</code></td></tr>
+<tr><td>2</td><td><code>22-part-02.json</code></td><td>2860</td><td>3,511,531 بايت</td><td><code>8b378b99cf7a60dd22caf7767163d2f13e731ef9b4ac1ad554f638c3a8780380</code></td></tr>
+<tr><td>3</td><td><code>23-part-03.json</code></td><td>2951</td><td>3,508,418 بايت</td><td><code>b9c534f47f1f977b5bdc278e6d048e9653125e097aab159d249f983b2b0b127c</code></td></tr>
+<tr><td>4</td><td><code>24-part-04.json</code></td><td>2597</td><td>3,508,422 بايت</td><td><code>9d58638b25cf3a9a882190615fb598b237d2ba731b049c3cb21f77f756aa8032</code></td></tr>
+<tr><td>5</td><td><code>25-part-05.json</code></td><td>2493</td><td>3,514,490 بايت</td><td><code>01d5db21ea41255f29936e5edfbe6b09ef0c1a8d72acbdada7473b9f8d3f8f6c</code></td></tr>
+<tr><td>6</td><td><code>26-part-06.json</code></td><td>2718</td><td>3,506,780 بايت</td><td><code>bdbb909ab1384af69bcabd356f4cfb311d28272eeb81b46c91c35837cb44b160</code></td></tr>
+<tr><td>7</td><td><code>27-part-07.json</code></td><td>2715</td><td>3,509,093 بايت</td><td><code>117c1bbfb38d185952902e578cbf374de14c831a6489af79654a82226d899458</code></td></tr>
+<tr><td>8</td><td><code>28-part-08.json</code></td><td>2884</td><td>3,502,552 بايت</td><td><code>992b315a80bd6695770e5fcea55be8fc24370697bf50012cf661029d5bfee7d7</code></td></tr>
+<tr><td>9</td><td><code>29-part-09.json</code></td><td>1456</td><td>1,784,892 بايت</td><td><code>d833a33f0ab7bfcc5aa16cd280dd781e6e67a915f8b21c7e49f53e5a18c45c6a</code></td></tr>
+</table>
+<p class="n">أسماء الملفات فيها بادئة رقمية من أداة الرفع؛ دي الأسماء الفعلية على الخادم ومطابقة لما في README.json.</p>
+<h2>شكل الملف</h2><p>كل جزء كائن واحد: <code>{"format":"madani-corpus-export","version":1,"part":1,"of":9,"count":N,"articles":[…]}</code>. وكل مادة كائن مسطّح بنفس مفاتيح القاعدة الأصلية بلا إعادة تسمية:</p>
+<table><tr><th>المفتاح</th><th>المعنى</th></tr>
+<tr><td><code>id</code></td><td>رقم تسلسلي فريد داخل الملف (1..23982)</td></tr>
+<tr><td><code>aid</code></td><td>نفس المعرّف كنص</td></tr>
+<tr><td><code>n</code></td><td>رقم المادة كما هو مطبوع في القانون (نص، قد يكون أرقامًا عربية)</td></tr>
+<tr><td><code>k</code></td><td>نوع المادة النصية (plain)</td></tr>
+<tr><td><code>law</code></td><td>اسم القانون بالعربية</td></tr>
+<tr><td><code>lawKey</code></td><td>مفتاح قصير للقانون</td></tr>
+<tr><td><code>ln</code></td><td>رقم القانون كنص (مثال "131")</td></tr>
+<tr><td><code>ly</code></td><td>سنة القانون (مثال "1948")</td></tr>
+<tr><td><code>text</code></td><td>نص المادة كاملًا، UTF-8، عربي</td></tr>
+<tr><td><code>status</code></td><td>الحالة كما وردت في المصدر (ساري/ملغي…)</td></tr>
+<tr><td><code>lc</code></td><td>حالة التحقق من النفاذ: unchecked | in_force | repealed | enacted_not_in_force | in_force_until_date</td></tr>
+<tr><td><code>c</code></td><td>درجة الثقة في النص: single_source | two_source</td></tr>
+<tr><td><code>b</code></td><td>أساس الإدراج: carried_from_base | secondary_source | …</td></tr>
+<tr><td><code>src</code></td><td>رابط المصدر الذي طابق نص المادة (غائب في 8,831 مادة)</td></tr>
+<tr><td><code>tier</code></td><td>درجة الترتيب (افتراضي 2)</td></tr>
+<tr><td><code>heading</code></td><td>عنوان الباب/الفصل داخل القانون</td></tr>
+<tr><td><code>notes</code></td><td>ملاحظات المنشأ والتحقق (نص حر)</td></tr>
+<tr><td><code>ed</code></td><td>تاريخ التحرير أو آخر تعديل (YYYY-MM-DD)</td></tr>
+<tr><td><code>sp</code></td><td>قوانين سابقة استُبدلت بهذا القانون (مفصولة بفواصل)</td></tr>
+<tr><td><code>sb</code></td><td>القانون الذي حلّ محل هذه المادة</td></tr>
+<tr><td><code>en</code></td><td>القانون الذي ألغى هذه المادة</td></tr>
+<tr><td><code>lg</code></td><td>كائن حالة القانون على مستوى القانون كله</td></tr>
+<tr><td><code>va</code></td><td>حقل تحقق داخلي — غير مستخدم في العرض</td></tr>
+<tr><td><code>vl</code></td><td>حقل تحقق داخلي — غير مستخدم في العرض</td></tr>
+<tr><td><code>tn</code></td><td>مرجع نصي داخلي</td></tr>
+</table>
+<h2>الأعداد</h2><ul><li>المواد: 23,982 — القوانين: 385</li><li>الثقة: single_source 18,657 — two_source 5,325</li><li>حالة النفاذ: unchecked 17,196 — in_force 5,574 — repealed 536 — enacted_not_in_force 552 — in_force_until_date 124</li><li>مواد بحقل مصدر: 15,151 — بلا مصدر: 8,831</li></ul>
+<div class="box"><b>حدود مهمة:</b> 8,831 مادة بلا رابط مصدر، و17,196 مادة حالتها unchecked. دي بيانات مُجمَّعة آليًا، مش مرجع قانوني نهائي، ولازم مراجعة بشرية قبل الاعتماد عليها.</div>
+<h2>الأحكام القضائية</h2><p>طبقة الأحكام منفصلة تمامًا ولم تُضمَّن في هذا التصدير: 2,118 حكمًا (نقض 1,135، دستورية 983).</p>
+<h2>الرخصة</h2><p>لا توجد رخصة معلنة. النصوص التشريعية المصرية المنشورة نصوص عامة، لكننا لا نؤكد حق إعادة التوزيع. من يدمج البيانات في نظام آخر يراجع الحقوق قبل النشر.</p>
+<p class="n">آخر تحديث: 2026-12-05.</p>
+</html>
