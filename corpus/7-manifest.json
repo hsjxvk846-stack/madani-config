@@ -1,0 +1,59 @@
+{
+ "format": "madani-corpus-manifest",
+ "version": 1,
+ "url": "https://hsjxvk846-stack.github.io/madani-config/corpus/",
+ "sha256": "dbc4732bf0a875b776d0da8cddf728b830ff52a3408647cbba2f87f6426e4a16",
+ "bytes": 4436702,
+ "counts": {
+  "base": 9167,
+  "extra": 14815,
+  "statuses_laws": 364
+ },
+ "notes": "قاعدة مساعد مدني — نسخة 1 مبنية من v62 (versionCode 110). التطبيق يتحقق من sha256 قبل التطبيق، ويرجع للنسخة المدمجة عند أي فشل. الملف مقسّم إلى 5 أجزاء؛ تُنزَّل بالترتيب ويُتحقق من بصمة كل جزء ثم بصمة الملف كاملًا.",
+ "generated": "2026-12-05T20:27:06",
+ "parts": [
+  {
+   "name": "12-part-01.b64",
+   "bytes": 675000,
+   "b64": 900000,
+   "sha256": "ab37a1f493394d594d0247d2e53d8070da08a394b58ba05a6e88a2eaa883352c"
+  },
+  {
+   "name": "13-part-02.b64",
+   "bytes": 675000,
+   "b64": 900000,
+   "sha256": "ac4daeb4fdd82aefe8fa0ee312d0b5c6d5416ff41eb9e0885e11bd41c088f786"
+  },
+  {
+   "name": "14-part-03.b64",
+   "bytes": 675000,
+   "b64": 900000,
+   "sha256": "cc3b7e29607892038cf34517f1c0d222975748e53502cb5e3e08a926fdb79533"
+  },
+  {
+   "name": "15-part-04.b64",
+   "bytes": 675000,
+   "b64": 900000,
+   "sha256": "29e08f2a3b9b260ef1520ea74e56c130c5afba8aceff3e36752acd867360b19e"
+  },
+  {
+   "name": "19-part-05.b64",
+   "bytes": 675000,
+   "b64": 900000,
+   "sha256": "f2a3b9b9bebea34168156897efc8e0bbb17762d4fbaac17060e2eab563968881"
+  },
+  {
+   "name": "17-part-06.b64",
+   "bytes": 675000,
+   "b64": 900000,
+   "sha256": "39455adad62ebb280ef48d55300e038d9a2cd4eb9bfba505cfc4cd6342b141f0"
+  },
+  {
+   "name": "18-part-07.b64",
+   "bytes": 386702,
+   "b64": 515604,
+   "sha256": "15c0d9868db249a3bd2e30a8703ee34391f27c6788008d3a44e4c44fc9998623"
+  }
+ ],
+ "encoding": "base64-per-part"
+}
