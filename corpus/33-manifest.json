@@ -1,0 +1,112 @@
+{
+ "format": "madani-corpus-manifest",
+ "version": 5,
+ "url": "https://hsjxvk846-stack.github.io/madani-config/corpus/",
+ "sha256": "1e3558b89d7153e7531e77f595fefd81c7c42382594bbb2fd21b5f88b7fa1304",
+ "bytes": 4701678,
+ "counts": {
+  "base": 10346,
+  "extra": 14815,
+  "statuses_laws": 364
+ },
+ "notes": "قاعدة مساعد مدني — نسخة 5 مبنية من v77 (versionCode 125). أُضيفت 770 مادة جديدة من 10 قوانين (12/1996، 53/1966، 143/1994، 72/2017، 206/2020، 119/2008، 94/2015، 10/2003، 149/2019، 182/2018)، كل مادة بمصدرها من fahmqanon.com. التطبيق يتحقق من sha256 قبل التطبيق ويرجع للنسخة المدمجة عند الفشل.",
+ "encoding": "base64-per-part",
+ "parts": [
+  {
+   "name": "17-t-part-01.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "83f5e23aaded1f094afad300f2ec39cbd2f83be38781c92b8879526ce6a33f33"
+  },
+  {
+   "name": "18-t-part-02.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "6cb224925c487e932951d1967f19a7e2cb83085b33523a7a3d75c006b6a41715"
+  },
+  {
+   "name": "19-t-part-03.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "99e8ecc4eb2fd80d94efba5ec37663e35225f1a108ded07f977719d81bb0b310"
+  },
+  {
+   "name": "20-t-part-04.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "9ed78e57cf4251ac8efab49ff1ed47bffbe3d884f4a0e95bef700aafc172f318"
+  },
+  {
+   "name": "21-t-part-05.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "68da1c49ac38223960f5559827f3837193af8d308ca222cb6e3c9fbced957b5e"
+  },
+  {
+   "name": "22-t-part-06.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "eb88ac3c07d8bd3ecd60f3f520c2280c874f20fc80ca1184aa4f5b59e3a1ea49"
+  },
+  {
+   "name": "23-t-part-07.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "cd7ddda9592dec46cb87672cf499e125c9883512badbb468e51ef0bf0e6a606b"
+  },
+  {
+   "name": "24-t-part-08.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "ffa45369f92adc19ec63fefc9b56e7eba4e0112e73ea8d18f392d6346935ee9d"
+  },
+  {
+   "name": "25-t-part-09.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "1c34b751efb28df7732eeee47a47b509918d47a59462ca08b5df8f775ad2a082"
+  },
+  {
+   "name": "26-t-part-10.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "ae0e164edbe0bb4f9b0ca505a7bba7e77b8f53d41781d9b74e3985e6f6255251"
+  },
+  {
+   "name": "27-t-part-11.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "6a215c08c7d43a7c6b488351f6f7851febba8748596044447929e79b90d5903f"
+  },
+  {
+   "name": "28-t-part-12.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "b0a646d13fa811b0f72b93ac5a808399f730f2cc3800d480c0dd84c9a57a1b3c"
+  },
+  {
+   "name": "29-t-part-13.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "7e24f778aa7adfe4341ce82b3e53a14de1363680955cf1cb0603b7e460bd9df8"
+  },
+  {
+   "name": "30-t-part-14.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "8df7b717e50914c762354889f18582798624f16a382385be4cce898424945812"
+  },
+  {
+   "name": "31-t-part-15.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "2521a5c814eee700f2b35941e78b868c3331eace0b7603488896e8cdf81d2f39"
+  },
+  {
+   "name": "32-t-part-16.b64",
+   "bytes": 201678,
+   "b64": 268904,
+   "sha256": "6f999c462e0abee19ca376380c7dfdb1f6775a0fd336c4fcca52aea97f3bf925"
+  }
+ ]
+}
