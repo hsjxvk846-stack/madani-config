@@ -1,77 +1,113 @@
 {
  "format": "madani-corpus-manifest",
- "version": 3,
+ "version": 4,
  "url": "https://hsjxvk846-stack.github.io/madani-config/corpus/",
- "sha256": "3420d8cdd76dd136ce5fef8a6746ebe3f24e6ab0ba51bc26becdc8ba5efb468d",
- "bytes": 4458803,
+ "sha256": "023ba6aef7061f7da0047c5091b886f43458811fdbc5c999ff045e09d8625499",
+ "bytes": 4522693,
  "counts": {
-  "base": 9278,
+  "base": 9576,
   "extra": 14815,
   "statuses_laws": 364
  },
- "notes": "قاعدة مساعد مدني — نسخة 3 مبنية من v77 (versionCode 125). أُضيفت 111 مادة ناقصة من قانون العمل 14/2025 (المواد من صفحات fahmqanon.com ومصدرها المعلن رسمي) لتصبح مواد القانون 302 مادة. التطبيق يتحقق من sha256 قبل التطبيق، ويرجع للنسخة المدمجة عند أي فشل. الملف مقسّم إلى 10 أجزاء؛ تُنزَّل بالترتيب ويُتحقق من بصمة كل جزء ثم بصمة الملف كاملًا.",
- "generated": "2026-12-06T04:20:00",
+ "notes": "قاعدة مساعد مدني — نسخة 4 مبنية من v77 (versionCode 125). أُضيفت 298 مادة ناقصة: قانون المحاماة 17/1983 (180 مادة) وقانون التأمينات الاجتماعية والمعاشات 148/2019 (118 مادة)، كل مادة بمصدرها من fahmqanon.com. التطبيق يتحقق من sha256 قبل التطبيق، ويرجع للنسخة المدمجة عند أي فشل.",
+ "generated": "2026-12-06T04:40:00",
+ "encoding": "base64-per-part",
  "parts": [
   {
-   "name": "1-v3-part-01.b64",
-   "bytes": 450000,
-   "b64": 600000,
-   "sha256": "a315dbb4186af40385dd815524853bf6bab525f7d07895ff72bb7f8b7621b002"
+   "name": "1-s-part-01.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "a0d0bf1b2e37974f1d070ed3e0e1bc086068012f2747cfef6a88e3ee8afd0df8"
   },
   {
-   "name": "2-v3-part-02.b64",
-   "bytes": 450000,
-   "b64": 600000,
-   "sha256": "e8c0735c908cf6ce8cf4372c274054cd25fae1d843ccd548cea4c09960feb5aa"
+   "name": "2-s-part-02.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "e70353c33a889d45e7ef47168a4540f594b857f85ddea31c7a3bec5a009ba2a8"
   },
   {
-   "name": "3-v3-part-03.b64",
-   "bytes": 450000,
-   "b64": 600000,
-   "sha256": "287e79d59c7d00fa517c31b8b73fb74b7dc6326fb7069d484ae2c89bdf7a19cb"
+   "name": "3-s-part-03.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "35eae723d54b1b8cb8b70328f8df8763947a4631266c787628657a47eeeef3f4"
   },
   {
-   "name": "4-v3-part-04.b64",
-   "bytes": 450000,
-   "b64": 600000,
-   "sha256": "522e0c15d4858da8d5d58bd050033632934363415826f05faddb77c7b585ab81"
+   "name": "4-s-part-04.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "62725e903c48b4181b8050846c0738972d9998b42473d64824d85af017a97b13"
   },
   {
-   "name": "5-v3-part-05.b64",
-   "bytes": 450000,
-   "b64": 600000,
-   "sha256": "7a44b8e11b2d2c67fc4a3bd44c7a385efe13a65be1142009477fea7a95541e29"
+   "name": "5-s-part-05.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "51c873f267df722d513cf18e060e3cc40c3e36a2f8ed992ff2fac18f51361bd9"
   },
   {
-   "name": "6-v3-part-06.b64",
-   "bytes": 450000,
-   "b64": 600000,
-   "sha256": "d2cbb0b8ab02010fe88ced5c920ccd94b28cfb7c3b08f028b2152e08d5a4d8c2"
+   "name": "6-s-part-06.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "b41950513757abd70c7fd65ad7a1912b6ab629f08d97ecb1c3eeaf5cee743286"
   },
   {
-   "name": "7-v3-part-07.b64",
-   "bytes": 450000,
-   "b64": 600000,
-   "sha256": "c5c62d893acf69a31e685b6354eca9d9ec9230c05eace03e5153f7f987fd7074"
+   "name": "7-s-part-07.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "977af28619217a1a0b002539b8d262f03390b420bbfc46d21a51c01326760bfd"
   },
   {
-   "name": "8-v3-part-08.b64",
-   "bytes": 450000,
-   "b64": 600000,
-   "sha256": "d041988fb4bceae008ee6c8d38045f2caa4c0aabf9806f344fc3289380bfb4f1"
+   "name": "8-s-part-08.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "5a66d327d37fac97c54ca3d2305f1727945bf247279d5afb8065e0114b77e9d9"
   },
   {
-   "name": "9-v3-part-09.b64",
-   "bytes": 450000,
-   "b64": 600000,
-   "sha256": "8deb56eea09c2d888c8f11000dcce618e5ba885cd961461c0eed4939270e6c4f"
+   "name": "9-s-part-09.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "a8b9e79932723d7986e2377fa962bf2afdd79cbd5208ee8bee2145031e22aec9"
   },
   {
-   "name": "10-v3-part-10.b64",
-   "bytes": 408803,
-   "b64": 545072,
-   "sha256": "e10f7da4a79a007ce996148415ebf2dea6fc59cdd195a5ba999967305ed73586"
+   "name": "10-s-part-10.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "4cd8803d52d5c747e781e3cce1a2e9501889b2058255d7602ecead64c2749e6e"
+  },
+  {
+   "name": "11-s-part-11.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "562d4c97dda9274e747093bc7a2b8cb9acd07c8ad35b56cae0d51e3d1a0b9f38"
+  },
+  {
+   "name": "12-s-part-12.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "56a6833b664c7f7a3e8db0bea9b3c21698851ed56bde01343556ed261055c459"
+  },
+  {
+   "name": "13-s-part-13.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "91eeaf8a3464cb787e5f9f41a44006efeab074d2d49a906eda565846acd1cf4e"
+  },
+  {
+   "name": "14-s-part-14.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "544e794a85c441f3fefa33edcbec5dd566044f4fe5612a94c4397cf7409aa2a5"
+  },
+  {
+   "name": "15-s-part-15.b64",
+   "bytes": 300000,
+   "b64": 400000,
+   "sha256": "cc84cad8b62f0b1ae66eb7e10a04150b3cb03a8b8a23ee4ec5fa822f0fdb5bcc"
+  },
+  {
+   "name": "16-s-part-16.b64",
+   "bytes": 22693,
+   "b64": 30260,
+   "sha256": "51d8d6d362d447920c7eb79649cccd54cb5bb6850da0832d915ee5962594e764"
   }
- ],
- "encoding": "base64-per-part"
+ ]
 }
