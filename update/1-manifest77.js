@@ -1,0 +1,1 @@
+window.__MADANI_UPDATE={"app": "com.mosaed.madani", "versionCode": 125, "versionName": "0.14.3", "url": "https://hsjxvk846-stack.github.io/madani-config/update/6-mosaed_madani_v77.apk", "sha256": "5643f0b82b755890257097498e5d8cb1a61eb658695f0868c11f9332ade3e9d5", "size": 9331241, "notes": "0.14.2: بطاقة الحكم تميز الإدارية وتعلن النص الكامل عندما يكون كاملًا"};
