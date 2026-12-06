@@ -1,0 +1,77 @@
+{
+ "format": "madani-corpus-manifest",
+ "version": 3,
+ "url": "https://hsjxvk846-stack.github.io/madani-config/corpus/",
+ "sha256": "3420d8cdd76dd136ce5fef8a6746ebe3f24e6ab0ba51bc26becdc8ba5efb468d",
+ "bytes": 4458803,
+ "counts": {
+  "base": 9278,
+  "extra": 14815,
+  "statuses_laws": 364
+ },
+ "notes": "قاعدة مساعد مدني — نسخة 3 مبنية من v77 (versionCode 125). أُضيفت 111 مادة ناقصة من قانون العمل 14/2025 (المواد من صفحات fahmqanon.com ومصدرها المعلن رسمي) لتصبح مواد القانون 302 مادة. التطبيق يتحقق من sha256 قبل التطبيق، ويرجع للنسخة المدمجة عند أي فشل. الملف مقسّم إلى 10 أجزاء؛ تُنزَّل بالترتيب ويُتحقق من بصمة كل جزء ثم بصمة الملف كاملًا.",
+ "generated": "2026-12-06T04:20:00",
+ "parts": [
+  {
+   "name": "1-v3-part-01.b64",
+   "bytes": 450000,
+   "b64": 600000,
+   "sha256": "a315dbb4186af40385dd815524853bf6bab525f7d07895ff72bb7f8b7621b002"
+  },
+  {
+   "name": "2-v3-part-02.b64",
+   "bytes": 450000,
+   "b64": 600000,
+   "sha256": "e8c0735c908cf6ce8cf4372c274054cd25fae1d843ccd548cea4c09960feb5aa"
+  },
+  {
+   "name": "3-v3-part-03.b64",
+   "bytes": 450000,
+   "b64": 600000,
+   "sha256": "287e79d59c7d00fa517c31b8b73fb74b7dc6326fb7069d484ae2c89bdf7a19cb"
+  },
+  {
+   "name": "4-v3-part-04.b64",
+   "bytes": 450000,
+   "b64": 600000,
+   "sha256": "522e0c15d4858da8d5d58bd050033632934363415826f05faddb77c7b585ab81"
+  },
+  {
+   "name": "5-v3-part-05.b64",
+   "bytes": 450000,
+   "b64": 600000,
+   "sha256": "7a44b8e11b2d2c67fc4a3bd44c7a385efe13a65be1142009477fea7a95541e29"
+  },
+  {
+   "name": "6-v3-part-06.b64",
+   "bytes": 450000,
+   "b64": 600000,
+   "sha256": "d2cbb0b8ab02010fe88ced5c920ccd94b28cfb7c3b08f028b2152e08d5a4d8c2"
+  },
+  {
+   "name": "7-v3-part-07.b64",
+   "bytes": 450000,
+   "b64": 600000,
+   "sha256": "c5c62d893acf69a31e685b6354eca9d9ec9230c05eace03e5153f7f987fd7074"
+  },
+  {
+   "name": "8-v3-part-08.b64",
+   "bytes": 450000,
+   "b64": 600000,
+   "sha256": "d041988fb4bceae008ee6c8d38045f2caa4c0aabf9806f344fc3289380bfb4f1"
+  },
+  {
+   "name": "9-v3-part-09.b64",
+   "bytes": 450000,
+   "b64": 600000,
+   "sha256": "8deb56eea09c2d888c8f11000dcce618e5ba885cd961461c0eed4939270e6c4f"
+  },
+  {
+   "name": "10-v3-part-10.b64",
+   "bytes": 408803,
+   "b64": 545072,
+   "sha256": "e10f7da4a79a007ce996148415ebf2dea6fc59cdd195a5ba999967305ed73586"
+  }
+ ],
+ "encoding": "base64-per-part"
+}
